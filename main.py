@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write a three-step burnt-rice rescue to /output/entry.txt.
+"""Write a three-step burnt-rice rescue to entry.txt.
 
 Standard library only, offline and deterministic. The output directory
 defaults to /output and can be overridden with MAKEFUN_OUTPUT_DIR for
